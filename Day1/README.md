@@ -102,4 +102,5 @@ ________________________________________
  Conclusion
 Monitoring and Logging are critical for maintaining system reliability in DevOps. Combined with alerting, they provide complete observability, enabling teams to detect, analyze, and resolve issues efficiently.
 
+Minor update for PR creation and review process.
 
