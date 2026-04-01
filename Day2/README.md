@@ -71,3 +71,72 @@ Application → Prometheus → Grafana Dashboard
 ##  Conclusion
 
 Prometheus and Grafana together provide a powerful monitoring solution for DevOps teams.
+
+---
+
+## Prometheus Setup (Basic Commands)
+
+# Download Prometheus
+wget https://github.com/prometheus/prometheus/releases/latest/download/prometheus-*.tar.gz
+
+# Extract
+tar -xvf prometheus-*.tar.gz
+
+# Navigate to folder
+cd prometheus-*
+
+# Run Prometheus
+./prometheus --config.file=prometheus.yml
+
+## Prometheus runs on:
+http://localhost:9090
+
+---
+
+## Grafana Setup (Basic Steps)
+
+# Install Grafana (Ubuntu example)
+
+sudo apt update
+sudo apt install -y grafana
+
+# Start Grafana
+sudo systemctl start grafana-server
+
+# Enable on boot
+sudo systemctl enable grafana-server
+
+# Access Grafana:
+http://localhost:3000
+
+# Default login:
+
+Username: admin
+Password: admin
+
+# Architecture Diagram
+
+Application → Prometheus → Grafana → User Dashboard
+
+---
+
+## How Prometheus Works
+Prometheus scrapes metrics from applications
+Stores data in time-series format
+Grafana visualizes the data
+
+---
+
+## How Grafana Works
+Connects to Prometheus as a data source
+Creates dashboards using queries
+Displays metrics visually (graphs, charts)
+
+
+## Summary
+Prometheus = Data collection & storage
+Grafana = Visualization
+Together = Complete monitoring solution
+
+
+
