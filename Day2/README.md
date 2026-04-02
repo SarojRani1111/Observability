@@ -139,4 +139,24 @@ Grafana = Visualization
 Together = Complete monitoring solution
 
 
+# Day 2 - Monitoring Setup
+
+## Tools Used
+- Prometheus
+- Node Exporter
+- Grafana
+- Docker
+
+## Files
+- prometheus.yml
+- docker-compose.yml
+
+![promtheus](day2-images/prometheus.yml-img-1.png)
+
+![docker-compose](day2-images/Docker-composefile-img-2.png)
+
+![grafana](day2-images/grafana-dashboard-img-3.png)
+
+![CPU+Memory-Graph](day2-images/CPU+Memory-Usage-img-4.png)
+
 
